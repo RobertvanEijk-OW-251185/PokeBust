@@ -74,10 +74,14 @@ const STAT_COLOURS = {
 // HP Formula:
 //  (( 2 * baseStat * level ) / 100 ) + level + 10
 
+// Calculate the Stat at a level
 function calcStatAtLevel(baseStat, level, isHP) {
+
 	if (isHP) {
+		// If the stat is hp, use this
 		return Math.floor((2 * baseStat * level) / 100) + level + 10;
 	} else {
+		// else if any other stat, use this formula
 		return Math.floor((2 * baseStat * level) / 100) + level + 5;
 	}
 }
